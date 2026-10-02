@@ -1,3 +1,3 @@
-**-Hobbyist developer.**
+**- Hobbyist developer.**
 
-**-Interested in CLI tools development.**
+**- Interested in Android and Serverless development.**
